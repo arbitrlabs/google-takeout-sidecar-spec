@@ -1,0 +1,7 @@
+site_name: Google Photos Takeout Sidecar & ZIP Reference
+site_description: Deterministic filename-matching and streaming rules for multi-part Google Photos Takeout exports.
+repo_url: https://github.com/arbitrlabs/google-takeout-sidecar-spec
+theme:
+  name: readthedocs
+nav:
+  - Specification: index.md
